@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+shots/
+.DS_Store
+*.log
+
+# licensed textbook — local demo only, never committed or deployed
+public/book.pdf

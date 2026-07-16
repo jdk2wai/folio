@@ -1,0 +1,176 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>A Field Guide to the Turned Page</title>
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Georgia, serif; color: #1a1917; }
+  .page {
+    width: 148mm; height: 210mm;
+    page-break-after: always;
+    position: relative;
+    padding: 18mm 16mm;
+    background: #f9f6ef;
+    overflow: hidden;
+  }
+  .mono { font-family: Menlo, monospace; font-size: 7.5pt; letter-spacing: 0.22em; text-transform: uppercase; color: #8a8172; }
+  .folio-num { position: absolute; bottom: 10mm; width: calc(100% - 32mm); text-align: center; font-family: Menlo, monospace; font-size: 7pt; color: #a39a88; }
+  h1 { font-weight: 400; font-size: 34pt; line-height: 1.05; letter-spacing: -0.01em; }
+  h2 { font-weight: 400; font-size: 22pt; line-height: 1.1; margin: 6mm 0 5mm; }
+  p { font-size: 10pt; line-height: 1.65; margin-bottom: 4mm; text-align: justify; }
+  .lede { font-size: 12pt; font-style: italic; color: #4a443a; }
+  .chapter-num { font-size: 90pt; color: #c9a86a; line-height: 1; font-style: italic; }
+  .rule { border: none; border-top: 0.5pt solid #c8bfae; margin: 6mm 0; }
+
+  .cover { background: #16140f; color: #ece5d4; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .frame { position: absolute; inset: 8mm; border: 0.75pt solid #c9a86a; }
+  .cover h1 { font-size: 44pt; font-style: italic; color: #f3ecdb; }
+  .cover .mono { color: #c9a86a; }
+
+  .plate { display: flex; align-items: center; justify-content: center; }
+  .plate-1 { background: linear-gradient(160deg, #1d2a3a 0%, #3e5a76 48%, #c9a86a 130%); }
+  .plate-2 { background: linear-gradient(20deg, #2a1d16 0%, #7a4a2e 55%, #e0b98a 130%); }
+  .plate svg { width: 70%; }
+  .plate .caption { position: absolute; bottom: 12mm; width: 100%; left: 0; text-align: center; color: rgba(255,255,255,0.75); font-family: Menlo, monospace; font-size: 7pt; letter-spacing: 0.3em; text-transform: uppercase; }
+
+  .toc li { list-style: none; display: flex; justify-content: space-between; font-size: 10.5pt; padding: 2.6mm 0; border-bottom: 0.5pt dotted #c8bfae; }
+  .drop::first-letter { font-size: 34pt; float: left; line-height: 0.85; padding: 1mm 2mm 0 0; color: #c9a86a; }
+  blockquote { font-size: 14pt; font-style: italic; line-height: 1.45; color: #4a443a; margin: 8mm 6mm; }
+</style>
+</head>
+<body>
+
+<div class="page cover">
+  <div class="frame"></div>
+  <div style="margin-top:30mm; text-align:center;">
+    <div class="mono">folio press · specimen no. 1</div>
+    <h1 style="margin-top:10mm;">A Field Guide<br>to the<br>Turned Page</h1>
+  </div>
+  <div style="text-align:center; margin-bottom:14mm;">
+    <div class="mono">mmxxvi</div>
+  </div>
+</div>
+
+<div class="page">
+  <div class="mono">contents</div>
+  <h2>In this volume</h2>
+  <ul class="toc">
+    <li><span>I &nbsp; The Weight of Paper</span><span>3</span></li>
+    <li><span>II &nbsp; On Turning</span><span>5</span></li>
+    <li><span>Plate — The Blue Hour</span><span>7</span></li>
+    <li><span>III &nbsp; The Spine Remembers</span><span>8</span></li>
+    <li><span>IV &nbsp; Marginalia</span><span>10</span></li>
+    <li><span>Plate — Amber Study</span><span>12</span></li>
+    <li><span>V &nbsp; Colophon</span><span>13</span></li>
+  </ul>
+  <div class="folio-num">2</div>
+</div>
+
+<div class="page">
+  <div class="chapter-num">I</div>
+  <h2>The Weight of Paper</h2>
+  <p class="lede">Every sheet carries two stories — the one printed on it, and the one it tells when it moves.</p>
+  <hr class="rule">
+  <p class="drop">Paper is the quietest of materials. It waits. It holds its ink without complaint for centuries, asking only to be kept dry and handled at the corners. And yet the instant a reader lifts its edge, paper becomes an instrument: it flexes, it sighs, it describes an arc through the air that no two turns ever quite repeat.</p>
+  <p>The engineers of the digital page spent two decades pretending this did not matter. They gave us the scroll, the swipe, the infinite feed — conveniences all, and all of them amnesiac. A scroll has no middle, no thickness, no sense of how far you have come.</p>
+  <div class="folio-num">3</div>
+</div>
+
+<div class="page">
+  <p class="drop">A book knows. Hold one you have half-read and your hands know the geography of your progress — the read pages resting under the left thumb, the unread under the right. The book is a map of its own reading.</p>
+  <p>This little volume exists to be turned. It is a specimen, a test pattern for a machine that folds light into paper. Turn its pages quickly and watch them cascade; turn them slowly and watch the sheet bow and settle. That bow — engineers call it the travelling curl — is the signature of the object you are holding now.</p>
+  <blockquote>&ldquo;The page is the only clock a reader needs.&rdquo;</blockquote>
+  <div class="folio-num">4</div>
+</div>
+
+<div class="page">
+  <div class="chapter-num">II</div>
+  <h2>On Turning</h2>
+  <p class="lede">A turn is a negotiation between stiffness and gravity, resolved in under a second.</p>
+  <hr class="rule">
+  <p class="drop">Watch a page mid-turn and you will see the bend travel. It begins near the free edge, where your finger lifts; it sweeps inward as the sheet comes over; it dies at the spine as the paper lays itself down. The physics is ordinary — a thin plate, a moving constraint — but the choreography is exquisite.</p>
+  <p>Faster readers flatten the arc. Impatient ones snap it. A child turning to the picture turns from the corner; a scholar verifying a citation turns from the middle of the fore-edge, flat and efficient. The turn is a fingerprint.</p>
+  <div class="folio-num">5</div>
+</div>
+
+<div class="page">
+  <p class="drop">In the machine rendering this page, each sheet hangs on a chain of forty-one invisible joints. When you drag, the joints negotiate: the root carries the sweep, the chain carries the bend, and a gaussian of curvature glides from edge to spine exactly as it does in cellulose.</p>
+  <p>None of this is visible, which is the point. Good simulation, like good typesetting, disappears into the thing it serves.</p>
+  <hr class="rule">
+  <p>What remains visible is light: the warm key raking across the paper's tooth, the cool fill lifting the shadows, the brass rim that finds the edge of every curled sheet. Paper is a lens for light, and a book is a small theatre of it.</p>
+  <div class="folio-num">6</div>
+</div>
+
+<div class="page plate plate-1">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="50" cy="42" r="26" fill="none" stroke="#f3ecdb" stroke-width="0.6"/>
+    <circle cx="50" cy="42" r="18" fill="none" stroke="#c9a86a" stroke-width="0.4"/>
+    <path d="M 10 78 Q 50 58 90 78" fill="none" stroke="#f3ecdb" stroke-width="0.6"/>
+    <path d="M 10 84 Q 50 66 90 84" fill="none" stroke="#c9a86a" stroke-width="0.4"/>
+  </svg>
+  <div class="caption">plate i · the blue hour</div>
+</div>
+
+<div class="page">
+  <div class="chapter-num">III</div>
+  <h2>The Spine Remembers</h2>
+  <p class="lede">Open any loved book and it falls open to the loved place.</p>
+  <hr class="rule">
+  <p class="drop">The spine is the book's memory. Every opening leaves a trace in the binding — a slight give, a preference. Libraries know this: a returned novel falls open at the scene everyone reads twice.</p>
+  <p>Digital books forgot to have spines, and so they forgot to remember. The volume you are holding keeps its spine at the centre of the stage, and the pages rise from it in a soft cascade, each sheet resting at a slightly different angle, the way real signatures fan when the glue relaxes.</p>
+  <div class="folio-num">8</div>
+</div>
+
+<div class="page">
+  <p class="drop">Thickness is honesty. The stack on the right is a promise of what remains; the stack on the left, a record of what has passed. Between them, the open spread is the present tense of reading.</p>
+  <blockquote>&ldquo;Show a reader where they are, and they will forgive you almost anything.&rdquo;</blockquote>
+  <p>Even the fore-edge earns its keep: hundreds of hairline sheets, each catching its own sliver of the key light. Run a thumb across a real book's fore-edge and you feel the same striations this machine draws two pixels at a time.</p>
+  <div class="folio-num">9</div>
+</div>
+
+<div class="page">
+  <div class="chapter-num">IV</div>
+  <h2>Marginalia</h2>
+  <p class="lede">The margin is where a book stops being the author's and starts being yours.</p>
+  <hr class="rule">
+  <p class="drop">Generous margins are not waste; they are hospitality. They give the eye a place to rest and the thumb a place to hold. This page keeps sixteen millimetres at each edge — enough for a pencilled objection, a coffee ring, a pressed flower.</p>
+  <p>The typographers of the incunabula understood proportion as a moral matter. Their margins followed the old canons: the inner smallest, the top a little more, the outer more again, the foot most of all.</p>
+  <div class="folio-num">10</div>
+</div>
+
+<div class="page">
+  <p class="drop">We honour the canon loosely here, the way a jazz player honours a melody. The point is not the ratio but the calm it produces — a page that breathes, text that sits low and confident, numerals that keep to themselves at the foot.</p>
+  <p>If you have turned this far, you have already felt the rhythm the margins make: text, plate, text, like rooms opening off a corridor. That rhythm is the oldest interface design there is.</p>
+  <hr class="rule">
+  <p>One more plate follows. Take it slowly.</p>
+  <div class="folio-num">11</div>
+</div>
+
+<div class="page plate plate-2">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <rect x="22" y="22" width="56" height="56" fill="none" stroke="#f3ecdb" stroke-width="0.6" transform="rotate(8 50 50)"/>
+    <rect x="30" y="30" width="40" height="40" fill="none" stroke="#c9a86a" stroke-width="0.4" transform="rotate(-4 50 50)"/>
+    <line x1="14" y1="86" x2="86" y2="14" stroke="#f3ecdb" stroke-width="0.4"/>
+  </svg>
+  <div class="caption">plate ii · amber study</div>
+</div>
+
+<div class="page">
+  <div class="chapter-num">V</div>
+  <h2>Colophon</h2>
+  <hr class="rule">
+  <p class="drop">This specimen was set in Georgia with Menlo sidenotes and printed to PDF by a headless browser, which is the twenty-first century's way of saying &ldquo;composed on a Monotype and proofed by lamplight.&rdquo;</p>
+  <p>It exists to demonstrate FOLIO, a small machine that takes any PDF — a novel, a deck, a dissertation, a takeout menu — and binds it into the object you have just been turning.</p>
+  <p style="margin-top:10mm;" class="mono">drop a pdf of your own. it becomes a book.</p>
+  <div class="folio-num">13</div>
+</div>
+
+<div class="page cover" style="display:flex; align-items:center; justify-content:center;">
+  <div class="frame"></div>
+  <div class="mono" style="text-align:center;">folio press<br><br>· f ·</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+# The McGraw Hill textbook is licensed material — local demo only, never deployed.
+public/book.pdf
+shots
+scripts/e2e.mjs
+scripts/fps.mjs

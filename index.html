@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FOLIO — every PDF becomes a book</title>
+  <meta name="description" content="Drop a PDF. Read it as a beautiful 3D book." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Fragment+Mono:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <canvas id="gl" data-testid="gl-canvas"></canvas>
+
+  <!-- ——— UI overlay (DOM, compositor-friendly) ——— -->
+  <div id="overlay" data-testid="overlay" data-stable="true">
+
+    <!-- persistent chrome -->
+    <header id="chrome-top">
+      <div id="wordmark" data-testid="wordmark">F&thinsp;O&thinsp;L&thinsp;I&thinsp;O</div>
+      <div id="doc-chip" class="hidden" data-testid="doc-chip">
+        <span id="doc-name"></span>
+        <button id="close-book" data-testid="close-book" title="Close book (Esc)">close &#10005;</button>
+      </div>
+    </header>
+
+    <!-- empty state — the invitation -->
+    <section id="state-empty" class="state" data-testid="state-empty">
+      <h1 class="invite">
+        <em>Give your PDF</em><br />a&nbsp;spine.
+      </h1>
+      <p class="invite-sub">
+        drop a file anywhere
+        <span class="dot">&middot;</span>
+        <button id="browse" class="linklike" data-testid="browse-btn">browse</button>
+        <span class="dot">&middot;</span>
+        <button id="sample" class="linklike" data-testid="sample-btn">open a book</button>
+      </p>
+    </section>
+
+    <!-- loading state -->
+    <section id="state-loading" class="state hidden" data-testid="state-loading">
+      <div class="pct"><span id="pct-num" data-testid="pct-num">0</span><span class="pct-sign">%</span></div>
+      <p id="load-status" class="mono-line" data-testid="load-status">OPENING DOCUMENT</p>
+    </section>
+
+    <!-- reading state -->
+    <section id="state-reading" class="state hidden" data-testid="state-reading">
+      <button id="prev" class="edge-nav left" data-testid="page-prev" title="Previous page (←)">&#8249;</button>
+      <button id="next" class="edge-nav right" data-testid="page-next" title="Next page (→)">&#8250;</button>
+      <footer id="chrome-bottom">
+        <div id="counter" class="mono-line" data-testid="page-counter">&nbsp;</div>
+        <div id="hints" class="mono-line dim" data-testid="hints">
+          &larr;&thinsp;&rarr; turn &middot; drag a page &middot; double-click or scroll to zoom &middot; F fullscreen
+        </div>
+      </footer>
+    </section>
+
+    <!-- drop glow -->
+    <div id="drop-ring" class="hidden" data-testid="drop-ring"><span>release to open</span></div>
+
+    <!-- error toast -->
+    <div id="toast" class="hidden" role="alert" data-testid="toast"></div>
+  </div>
+
+  <!-- debug panel (Ctrl+Shift+D) -->
+  <aside id="debug" class="hidden" data-testid="debug-panel">
+    <div id="debug-head">
+      <span id="debug-fps" data-testid="debug-fps">— fps</span>
+      <span id="debug-gl"></span>
+      <span class="spacer"></span>
+      <button id="debug-copy" data-testid="debug-copy">copy</button>
+      <button id="debug-clear" data-testid="debug-clear">clear</button>
+    </div>
+    <div id="debug-filters"></div>
+    <div id="debug-log" data-testid="debug-log"></div>
+  </aside>
+
+  <input type="file" id="file-input" accept="application/pdf,.pdf" hidden data-testid="drop-input" />
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
